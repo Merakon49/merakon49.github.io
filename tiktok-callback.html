@@ -1,0 +1,17 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>MERAKON — TikTok yetkilendirme</title><link rel="stylesheet" href="stil.css"></head><body>
+<header><div class="m">M</div><div><h1>TikTok yetkilendirme</h1><div class="k">MERAKON Yayın · authorization return page</div></div></header>
+<p>Bu sayfa yalnızca TikTok'un verdiği tek kullanımlık yetkilendirme kodunu <strong>bu tarayıcıda</strong> gösterir; kodu hiçbir yere göndermez ve saklamaz. Kod kısa sürede geçersiz olur.</p>
+<p class="en">This page only displays the one-time authorization code returned by TikTok <strong>in this browser</strong>; it does not send or store it anywhere. The code expires shortly.</p>
+<div class="kod" id="sonuc">Kod bulunamadı / No code found.</div>
+<nav><a href="index.html">MERAKON</a><a href="gizlilik.html">Gizlilik Politikası / Privacy Policy</a></nav>
+<script>
+  const p = new URLSearchParams(location.search), kod = p.get("code"), hata = p.get("error");
+  const el = document.getElementById("sonuc");
+  if (kod) { el.textContent = ""; const b = document.createElement("b"); b.textContent = "Kod / Code: ";
+             const c = document.createElement("code"); c.textContent = kod; el.append(b, c); }
+  else if (hata) { el.textContent = "Hata / Error: " + hata + " " + (p.get("error_description") || ""); }
+  history.replaceState(null, "", location.pathname);   // kodu adres çubuğundan ve geçmişten kaldır
+</script>
+</body></html>

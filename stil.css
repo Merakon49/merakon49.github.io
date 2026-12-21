@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--a:#c99a1e}
+body{font:16px/1.65 -apple-system,Segoe UI,Inter,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:40px 22px 80px;color:#1d1d1f;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#ececf0;background:#0b0b0e}}
+header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.m{width:40px;height:40px;border:3px solid var(--a);border-radius:9px;display:grid;place-items:center;font-weight:900;color:var(--a)}
+h1{font-size:28px;letter-spacing:-.02em;margin:0 0 4px}h2{font-size:19px;margin:30px 0 8px}
+.k{opacity:.65;font-size:14px}a{color:var(--a)}nav a{margin-right:16px}hr{border:0;border-top:1px solid #8884;margin:40px 0}
+.giris{font-size:18px;max-width:620px}.en{opacity:.75;font-size:16px}
+.kanallar{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.dugme{display:inline-block;padding:10px 16px;border-radius:10px;border:1.5px solid var(--a);text-decoration:none;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px}nav a{margin-right:0}
+code{font-size:15px;word-break:break-all}.kod{padding:14px;border:1px solid #8886;border-radius:10px;margin:12px 0}
