@@ -10,7 +10,9 @@
   const p = new URLSearchParams(location.search), kod = p.get("code"), hata = p.get("error");
   const el = document.getElementById("sonuc");
   if (kod) { el.textContent = ""; const b = document.createElement("b"); b.textContent = "Kod / Code: ";
-             const c = document.createElement("code"); c.textContent = kod; el.append(b, c); }
+             const c = document.createElement("code"); c.textContent = kod; el.append(b, c);
+             const s = p.get("state"); if (s) { const b2 = document.createElement("b"); b2.textContent = " · Durum / State: ";
+             const c2 = document.createElement("code"); c2.textContent = s; el.append(b2, c2); } }
   else if (hata) { el.textContent = "Hata / Error: " + hata + " " + (p.get("error_description") || ""); }
   history.replaceState(null, "", location.pathname);   // kodu adres çubuğundan ve geçmişten kaldır
 </script>
